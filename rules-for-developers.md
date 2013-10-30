@@ -1,0 +1,41 @@
+The platform has the following scheme:
+
+[TO BE DONE]
+
+To clone the repository:
+
+`git clone https://github.com/lpantano/InvFest-code.git invdb`
+
+Some configuration to allow push commits:
+
+`git remote set-url origin https://$USERNAME@github.com/$USERNAME/InvFest-code.git`
+
+Change to dev branch:
+
+`git checkout dev`
+
+Change to your own branch
+
+`git checkout -b $NAME_YOUR_BRANCH`
+
+Do some changes somewhere:
+
+`git add $FILE_CHANGED`
+`git commit -a -m '$MESSAGE'`
+
+From here you can see your changes at: $IPSERVER/mcaceres-lab/$USER-space/invdb/
+
+When you are sure your changes work well, just push to server:
+
+`git push -u origin $NAME_YOUR_BRANCH`
+
+When you are ready to test all your changes to dev version:
+
+Merge your branch to dev (more links related to merging [1](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging), [2](http://www.gitguys.com/topics/temporarily-stashing-your-work/) )
+
+`git checkout dev`
+`git merge dev`
+
+From here your changes are at the developing version $IPSERVER/mcaceres-lab/invdb-dev
+
+When everything is ready, just mark the issue as solved, and the admin will update the stable version.
