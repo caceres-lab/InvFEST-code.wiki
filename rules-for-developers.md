@@ -1,6 +1,6 @@
 The platform has the following scheme:
 
-[TO BE DONE]
+![scheme invfest](https://raw.github.com/lpantano/InvFest-code/gh-pages/images/scheme_invfest.jpg)
 
 To clone the repository:
 
