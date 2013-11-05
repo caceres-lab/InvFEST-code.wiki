@@ -10,7 +10,7 @@ To clone the repository:
 
 Some configuration to allow push commits:
 
-`git remote set-url origin https://$USERNAME@github.com/$USERNAME/InvFest-code.git`
+`git remote set-url origin https://$USERNAME@github.com/lpantano/InvFest-code.git`
 
 Change to dev branch:
 
@@ -40,6 +40,8 @@ Merge your branch to dev (more links related to merging [1](http://git-scm.com/b
 `git checkout dev`
 
 `git merge $NAME_YOUR_BRANCH`
+
+`git push -u origin dev`
 
 From here your changes are at the developing version **$IPSERVER/mcaceres-lab/invdb-dev**
 
