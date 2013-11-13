@@ -18,6 +18,10 @@ Change to dev branch:
 
 ### Repeat steps for each change you want to do
 
+To get the last version of dev
+
+`git pull`
+
 Change to your own branch
 
 `git checkout -b $NAME_YOUR_BRANCH`
@@ -46,3 +50,6 @@ Merge your branch to dev (more links related to merging [1](http://git-scm.com/b
 From here your changes are at the developing version **$IPSERVER/mcaceres-lab/invdb-dev**
 
 When everything is ready, just mark the issue as solved, and the admin will update the stable version.
+
+* To remove local branch that you didn't commit
+`git branch -d $NAME_BRANCH
