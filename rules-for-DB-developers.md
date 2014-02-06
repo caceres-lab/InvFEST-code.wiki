@@ -7,10 +7,9 @@ Protocol to follow. You see a issue that affect DB, so
 3. IF SOMEONE IS WORKING: contact to him/her and coordinate changes, only one person changing one table/or procedure
 4. Any change should be apply to **dev database** while testing. First _DUMP from stable version to dev version_ the table or procedure you want to change if exists
 5. When your change is working, apply the command that works to the **stable version** (IMPORTANT: YOU SHOULD APPLY THE COMMAND/S, DO NOT COPY DATA)
-6. After checking everything is correct in stable version, DUMP the table/procedure you changed from the stable version to a file: table.sql 
-7. Commit the new version to INVFEST-DB REPOSITORY and give the following information: major change, minor change or major fixed, minor fixed along with some short information of the change
+6. Close de ISSUE and comment the command used on the database or the change done.
 
-
+### NO APPLY NOW
 After each commit the DB will be dump and saved it following the next versioning system:
 
 1. simple nomenclature a.b.c
