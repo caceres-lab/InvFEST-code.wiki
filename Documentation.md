@@ -7,6 +7,8 @@
 
 ### functions description
 
+### show hits
+The page `statistics.php` show the last hits. It is base on the output of a bash script: `monthsum.sh`, which produce each month data per day: `2014.month.xday.txt.bz2` and compressed to `bz2` the raw hits: `2014.month.raw.bz2`. It runs the first day of each month. The file `hits.txt` is the raw files containing the hits for the current month.
 
 ### show inversion track
 The page `php/showinv.php` will show a track containing the info of gbk files. The files used are in `gbk` folder, and are `*.tab`. These files are converted with the script that are in the same folder `gb2bed.py`. It needs as input the gbk files created by lab people and Biopython (so probably cannot run at the server). Standard step to update files:
