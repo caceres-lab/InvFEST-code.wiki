@@ -53,3 +53,27 @@ When everything is ready, just mark the issue as solved, and the admin will upda
 
 * To remove local branch that you didn't commit
 `git branch -d $NAME_BRANCH
+
+
+### update dev version
+
+admin user should go to `/var/www/mcaceres-lab/invdb-dev` and do:
+
+```
+git pull
+```
+
+### update stable version 
+This should be done after main developers agree that the dev version is stable.admin user should go to `/var/www/mcaceres-lab/invdb-dev` and do:
+
+```
+git checkout master
+git merge dev
+git push
+```
+After that you should update the stable version in the right web server folder. Got to `/var/www/mcaceres-lab/invdb`, and do:
+
+```
+git pull
+```
+
