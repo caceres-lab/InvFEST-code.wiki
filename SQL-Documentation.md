@@ -5,7 +5,7 @@
 
 ***
 
-* ### add_validation 
+### add_validation 
 
 <a name="add_validation"></a>
 
@@ -15,7 +15,7 @@
 
 **description**
 
-* ### add_study
+### add_study
 
 <a name="add_study"></a>
 
