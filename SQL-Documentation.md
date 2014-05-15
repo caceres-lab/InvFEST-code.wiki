@@ -6,17 +6,15 @@
 ***
 
 ### add_validation 
-
 <a name="add_validation"></a>
 
 **input**
-
+>  data1, data2
 **output**
 
 **description**
 
 ### add_study
-
 <a name="add_study"></a>
 
 **input**
