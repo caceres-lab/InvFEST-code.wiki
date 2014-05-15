@@ -6,8 +6,13 @@
 ***
 
 * ### add_validation 
-<a name="add_validation"></a> 
+<a name="add_validation"></a>
+**input**
+**output**
+**descrption**
 
 * ### add_study
-<a name="add_study"></a> 
-
+<a name="add_study"></a>
+**input**
+**output**
+**descrption**
