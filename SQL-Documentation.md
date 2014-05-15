@@ -9,10 +9,10 @@
 <a name="add_validation"></a>
 **input**
 **output**
-**descrption**
+**description**
 
 * ### add_study
 <a name="add_study"></a>
 **input**
 **output**
-**descrption**
+**description**
