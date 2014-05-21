@@ -2,6 +2,7 @@
 
 * [add_validation](#add_validation)
 * [add_study](#add_study)
+* [add_individual_genotype](#add_individual_genotype)
 
 ***
 
@@ -27,3 +28,16 @@
 
 **Description**
 > It is a procedure that adds a new study that predict or validates inversions. The information is taken from the PubMed.
+
+***
+
+#### add_individual_genotype
+<a name="add_individual_genotype"></a>
+
+**Input**
+> **`Individual code`** _varchar_, **`Gender`** _varchar_, **`Population`** _varchar_, **`Region`** _varchar_, **`Family code`** _varchar_, **`Relationship within the family`** _varchar_, **`Genotype`** _varchar_, **`Allele comment`** _varchar_, **`Panel`** _varchar_, **`Inversion ID`** _int_, **`Validation ID`** _int_, **`User ID`** _int_
+
+**Description**
+> It is a procedure that adds the individual information from genotyping assays associated to a validation.
+
+***
