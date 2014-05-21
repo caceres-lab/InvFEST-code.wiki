@@ -9,7 +9,7 @@
 <a name="add_validation"></a>
 
 **Input**
->  **`inversion ID`** _int_, **`research name`** _varchar_, **`validation outcome`** _varchar_, **`valiadtion method`** _varchar_, **`PCR conditions`** _varchar_, **`primer`** _varchar_, **`validation comment`** _varchar_, **`user ID`** _int_
+>  **`Inversion ID`** _int_, **`Research name`** _varchar_, **`Validation outcome`** _varchar_, **`Valiadtion method`** _varchar_, **`PCR conditions`** _varchar_, **`Primer`** _varchar_, **`Validation comment`** _varchar_, **`User ID`** _int_
 
 **Output**
 >  **`validation ID`** _int_
@@ -23,7 +23,7 @@
 <a name="add_study"></a>
 
 **Input**
-> **`study name`** _varchar_, **`PubMed ID`** _int_, **`year`** _int_, **`journal`** _varchar_, **`author`** _varchar_, **`pred_error_val`** _int_, **`aim`** _varchar_, **`method`** _varchar_, **`description`** _varchar_, **`user ID`** _int_
+> **`Study name`** _varchar_, **`PubMed ID`** _int_, **`Year`** _int_, **`Journal`** _varchar_, **`First author`** _varchar_, **`Method`** _varchar_, **`Description of the study`** _varchar_, **`User ID`** _int_
 
 **Description**
 > It is a procedure that adds a new study that predict or validates inversions. The information is taken from the PubMed.
