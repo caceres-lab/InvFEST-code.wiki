@@ -3,6 +3,7 @@
 * [add_validation](#add_validation)
 * [add_study](#add_study)
 * [add_individual_genotype](#add_individual_genotype)
+* [add_phenotipic_effect](#add_phenotipic_effect)
 
 ***
 
@@ -39,5 +40,16 @@
 
 **Description**
 > It is a procedure that adds the individual information from genotyping assays associated to a validation.
+
+***
+
+#### add_phenotipic_effect
+<a name="add_phenotipic_effect"></a>
+
+**Input**
+> `Inversion ID` _int_, `Effect` _text_, `Data source` _varchar_, `User ID` _int_
+
+**Description**
+> It is a procedure that adds the information of phenotypic consequence of the inversion.
 
 ***
