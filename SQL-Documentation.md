@@ -5,6 +5,8 @@
 * [add_individual_genotype](#add_individual_genotype)
 * [add_phenotipic_effect](#add_phenotipic_effect)
 * [inv_frequency](#inv_frequency)
+* [split_inv](#split_inv)
+* [merge_inv](#merge_inv)
 
 ***
 
@@ -66,5 +68,31 @@
 
 **Description**
 > It is a funtion that computes and return the frequency of population of a inversion. The calculation can be done globally or filtering by population, region and even for a specific genotyping study. The result is a concatenated string with the values of total alleles; inverted alleles; inversion frequency; and the statistic values of the HW equilibrium.
+
+***
+
+#### split_inv
+<a name="split_inv"></a>
+
+**Input**
+
+> **`Current Inversion ID for splilting`** _int_, **`Prediction list for first new one inversion`** _varchar_, **`Prediction list for second new one inversion`** _varchar_, **`Validation list for first new one inversion`** _varchar_, **`Validation list for second new one inversion`** _varchar_, **`Status for first new one inversion`** _varchar_, **`Status for second new one inversion`** _varchar_, **`User ID`** _int_
+
+**Description**
+> It is a procedure that manages the information initially in a single inversion to split it in two new ones and redistribute the predictions, validations and all the associated data.
+
+***
+
+#### merge_inv
+<a name="merge_inv"></a>
+
+**Input**
+> **`Current Inversion ID list for merging`** _varchar_,  **`User ID`** _int_
+
+**Output**
+>  **`value of new inversion ID`** _int_
+
+**Description**
+> It is a function that manages the information initially distributed in several inversions to merge the list in a single new one setting into this the predictions, validations and all the associated data.
 
 ***
