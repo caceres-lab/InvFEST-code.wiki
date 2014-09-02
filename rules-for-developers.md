@@ -15,6 +15,7 @@ Clone the repository:
 Some configuration to allow push commits:
 
 `cd invdb`
+
 `git remote set-url origin https://$USERNAME@github.com/caceres-lab/InvFest-code.git`
 
 Change to dev branch:
