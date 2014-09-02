@@ -37,7 +37,7 @@ Do some changes somewhere:
 `git add $FILE_CHANGED`
 `git commit -a -m '$MESSAGE'`
 
-From here you can see your changes at: **$IPSERVER/mcaceres-lab/$USER-space/invdb/**
+From here you can see your changes at: **http://158.109.215.162/mcaceres-lab/$USER-space/invdb/**
 
 When you are sure your changes work well, just push to server:
 
@@ -53,7 +53,7 @@ Merge your branch to dev (more links related to merging [1](http://git-scm.com/b
 
 `git push -u origin dev`
 
-From here your changes are at the developing version **$IPSERVER/mcaceres-lab/invdb-dev**
+From here your changes are at the developing version **http://158.109.215.162/mcaceres-lab/invdb-dev**
 
 When everything is ready, just mark the issue as solved, and the admin will update the stable version.
 
