@@ -4,13 +4,18 @@ The platform has the following scheme:
 
 ### Just one time
 
-To clone the repository:
+Go to your space in the server:
 
-`git clone https://github.com/lpantano/InvFest-code.git invdb`
+`cd /var/www/mcaceres-lab/$USER-space`
+
+Clone the repository:
+
+`git clone https://github.com/caceres-lab/InvFest-code.git invdb`
 
 Some configuration to allow push commits:
 
-`git remote set-url origin https://$USERNAME@github.com/lpantano/InvFest-code.git`
+`cd invdb`
+`git remote set-url origin https://$USERNAME@github.com/caceres-lab/InvFest-code.git`
 
 Change to dev branch:
 
