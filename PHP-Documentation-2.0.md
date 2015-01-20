@@ -9,7 +9,7 @@
 
 * **download.php**:
 
-     List all downloadable files of InvFEST, together with information for the direct access to the database server ("Downloads" menu from the website).
+     List all downloadable files of InvFEST, in addition to information for the direct access to the database server ("Downloads" menu from the website).
 
 * **help.php**:
  
