@@ -236,7 +236,7 @@ Apparently it is not used anymore.
 
 * **php/security_layer.php**:
 
-Login control. If the user is not logged in, it redirects him to the InvFEST home wepbpage.
+Login control. If the user is not logged in, it redirects him to the InvFEST home webpage.
 
 * **php/select_index.php.php**:
 
