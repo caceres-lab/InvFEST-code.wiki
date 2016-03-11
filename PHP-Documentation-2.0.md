@@ -262,11 +262,11 @@ Example:
 
 * **php/select_new_study.php**:
 
-Apparently it is not user anymore. Replaced by (?).
+Apparently it is not used anymore. Replaced by (?).
 
 * **php/select_new_validation.php**:
 
-Apparently it is not user anymore. Replaced by (?).
+Apparently it is not used anymore. Replaced by (?).
 
 * **php/select_report.php**:
 
@@ -274,11 +274,11 @@ Queries and retrieves the data for the specified inversion that is required for 
 
 * **php/select_split_inv.php**:
 
-Apparently it is not user anymore.
+Apparently it is not used anymore.
 
 * **php/_split_inversions.php**:
 
-Apparently it is not user anymore. Replaced by `add_split_inversions.php`.
+Apparently it is not used anymore. Replaced by `add_split_inversions.php`.
 
 * **php/structure_page.php**:
 
