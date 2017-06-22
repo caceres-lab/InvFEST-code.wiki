@@ -256,21 +256,21 @@ To change colors or add features:
 
 * **php/select_index.php.php**:
 
-     Sends multiple querys to the database to select/store specific data into variables which are retrieved in other php pages.
+     Sends multiple queries to the database to select/store specific data into variables which are retrieved in other php pages.
 
      Example:
 
-     1) Select distinc inversions' status query which is stored in a variable named as "_inversion_status_option_". It will be shown for example in the search webpage as an inversion filter option.
+     1) Select distinct inversions' status query which is stored in a variable named as "_inversion_status_option_". It will be shown for example in the search webpage as an inversion filter option.
 
-`$sql_inversion_status="select distinct inversions' status where status is not null order by status;";`
+     `$sql_inversion_status="select distinct inversions' status where status is not null order by status;";`
 `$result_inversion_status = mysql_query($sql_inversion_status);`
 `while($thisrow = mysql_fetch_array($result_inversion_status)){`
 	`$inversion_status_option.="<option value=\"".$thisrow["status"]."\">".$thisrow["status"]."</option>";`
 }
 
-     2) Select distinc researcher names query which is stored in a variable named as "_research_name_option_":
+     2) Select distinct researcher names query which is stored in a variable named as "_research_name_option_":
 
-`$sql_research_name="select distinct name from researchs where name is not null order by name;";`
+     `$sql_research_name="select distinct name from researchs where name is not null order by name;";`
 `$result_research_name = mysql_query($sql_research_name);`
 `while($thisrow = mysql_fetch_array($result_research_name)){`
 	`$research_name_option.="<option value=\"".$thisrow["name"]."\">".$thisrow["name"]."</option>";`
