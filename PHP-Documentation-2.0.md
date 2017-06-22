@@ -228,20 +228,20 @@ To change colors or add features:
 
      Defines the form for the following inversion's atributes:
 
-    *Status 
+    - Status 
                 Example:
 
                 "TRUE"   		=> "<font color='green'>Validated</font>"
 	            "FALSE"  		=> "<font color='red'>False</font>"
 
-    *Effects
+    - Effects
       
                  Example:
                  
                  "NA" 			=> "<font color='grey'>NA</font>",
 	         "intergenic" 		=> "<font color='grey'>Intergenic breakpoints</font>"
 
-    *Definition method
+    - Definition method
 
                  "manual curation" 		=> "<font color='green'>Manual curation</font>",
 	         "default informatic definition" => "<font color='red'>Default informatic definition</font>"
