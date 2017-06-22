@@ -170,11 +170,11 @@
 
 * **php/echo_fosmids.php**:
 
-     Creates a download file ("probes.txt") containing all the supporting fosmid probes for an inversion prediction. The script is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "`Support`" field from the "_Predictions_" section of the report webpage.
+     Creates a download file (`probes.txt`) containing all the supporting fosmid probes for an inversion prediction. The script is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "_Support_" field from the "_Predictions_" section of the report webpage.
 
 * **php/echo_individuals.php**:
 
-     Creates a download file ("individuals_predicted.txt") containing all the individuals for an inversion prediction. The script is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "_Individuals_" field from the "_Predictions_" section of the report webpage.
+     Creates a download file (`individuals_predicted.txt`) containing all the individuals for an inversion prediction. The script is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "_Individuals_" field from the "_Predictions_" section of the report webpage.
 
 * **php/echo_individualsVal.php**:
 
