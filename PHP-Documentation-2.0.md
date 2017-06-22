@@ -39,12 +39,12 @@
    2. run the script python `gb2bed.py file.gbk`
    3. copy tab files to gbk folder at server
 
-To add new inversions:
+     To add new inversions:
 
    1. Do previous steps
    2. Add to the variable `$filelist` the new inversion: name => file_name
 
-To change colors or add features:
+     To change colors or add features:
 
    1. The `switch` function in the script handle the colors of different features: SD, BP, Genes... Just add a new line of code
    2. To filter out a new feature (like Primers), go to the `if` line, and add `or strpos($feat[0],"NEWFEATURE"`). That will avoid to plot that feature.
