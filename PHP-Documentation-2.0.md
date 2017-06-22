@@ -178,7 +178,7 @@
 
 * **php/echo_individualsVal.php**:
 
-     Creates a download file ("individuals_validated.txt") containing all the individuals and their genotype for a validated inversion. The script is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "_Genotyping_" field from the "_Validation and genotyping_" section of the report webpage.
+     Creates a download file ("individuals_validated.txt") containing all the individuals and their genotype for a validated inversion. It is executed automatically when the user clicks on the icon (![](http://invfestdb.uab.cat/img/download.png)) from the "_Genotyping_" field from the "_Validation and genotyping_" section of the report webpage.
 
 * **php/echo_menu.php**:
 
