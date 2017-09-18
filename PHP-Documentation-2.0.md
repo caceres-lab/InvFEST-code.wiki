@@ -68,6 +68,10 @@
      After adding the new inversion validation to the database, it executes automatically
 `run_breakseq.sh` for the inversion's BreakSeq annotation and retrieves the modified or added inversions. 
 
+* **tool_predictions_individuals_only.php**:
+
+     If there are missing prediction individuals, this script can replace `tool_predictions.php`, and be used exactly the same way. Individuals will be added to the corresponding predictions, without generating redundant information. 
+
 
 * **tool_validations.php**:
 
