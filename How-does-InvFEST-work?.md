@@ -1,0 +1,5 @@
+The InvFEST database is managed with MySQL and contains three schemas: INVFEST-DB, INVFEST-DB-dev and INVFEST-DB-PUBLIC. They correspond to the private (user and password are required), the development and the public version of InvFEST. 
+
+The associated web page (invfestdb.uab.cat for the private and public version and invfestdb-dev.uab.cat for the development version)  is mainly written in php. 
+
+In this section, the php files and the MySQL procedures are documented, and how are they related to each other is exemplified with the explanation of common processes such as the incorporation of new predictions and validations to the database. 
