@@ -6,4 +6,4 @@ In this section, the [php files][php] and the [MySQL procedures][sql] are docume
 
 [php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
 [sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
-[proc]:
+[proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
