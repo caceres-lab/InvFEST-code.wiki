@@ -1,4 +1,4 @@
-* [How does InvFEST work][how]
+* [How does InvFEST work?][how]
   * [PHP documentation][php]
   * [MySQL documentation][sql]
   * [Common processes][proc]
@@ -6,7 +6,7 @@
 * [Backups and updates][bkup]
 * [Rules for developers][rules]
 
-[how]:
+[how]: https://github.com/caceres-lab/InvFEST-code/wiki/How-does-InvFEST-work%3F
 [php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
 [sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
