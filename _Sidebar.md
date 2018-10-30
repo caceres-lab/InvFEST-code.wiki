@@ -7,8 +7,8 @@
 * [Rules for developers][rules]
 
 [how]:
-[php]: https://github.com/caceres-lab/InvFEST-code/wiki/php-documentation
-[sql]: https://github.com/caceres-lab/InvFEST-code/wiki/sql-documentation
+[php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
+[sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
 [problems]:
 [bkup]:
