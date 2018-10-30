@@ -1,0 +1,1 @@
+Check out the rules for developers and the rules for DB developers
