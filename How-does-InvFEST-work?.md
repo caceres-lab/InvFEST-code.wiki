@@ -5,5 +5,5 @@ The associated web page (invfestdb.uab.cat for the private and public version an
 In this section, the [php files][php] and the [MySQL procedures][sql] are documented, and how are they related to each other is exemplified with the explanation of [common processes][proc] such as the incorporation of new predictions and validations to the database. 
 
 [php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
-[sql]:
+[sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]:
