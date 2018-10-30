@@ -12,4 +12,4 @@
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
 [problems]: https://github.com/caceres-lab/InvFEST-code/wiki/How-to-solve-common-problems
 [bkup]: https://github.com/caceres-lab/InvFEST-code/wiki/backups-and-updates
-[rules]:
+[rules]: https://github.com/caceres-lab/InvFEST-code/wiki/The-rules-for-developers
