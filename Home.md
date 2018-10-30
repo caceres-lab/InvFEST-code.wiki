@@ -1,1 +1,4 @@
-Welcome to the InvFest-code wiki!
+Welcome to the InvFEST code wiki!
+
+# Table of contents
+
