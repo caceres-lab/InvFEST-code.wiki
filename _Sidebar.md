@@ -10,6 +10,6 @@
 [php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
 [sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
-[problems]:
-[bkup]:
+[problems]: https://github.com/caceres-lab/InvFEST-code/wiki/How-to-solve-common-problems
+[bkup]: https://github.com/caceres-lab/InvFEST-code/wiki/backups-and-updates
 [rules]:
