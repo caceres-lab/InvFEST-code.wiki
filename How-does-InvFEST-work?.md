@@ -2,4 +2,8 @@ The InvFEST database is managed with MySQL and contains three schemas: INVFEST-D
 
 The associated web page (invfestdb.uab.cat for the private and public version and invfestdb-dev.uab.cat for the development version)  is mainly written in php. 
 
-In this section, the php files and the MySQL procedures are documented, and how are they related to each other is exemplified with the explanation of common processes such as the incorporation of new predictions and validations to the database. 
+In this section, the [php files][php] and the [MySQL procedures][sql] are documented, and how are they related to each other is exemplified with the explanation of [common processes][proc] such as the incorporation of new predictions and validations to the database. 
+
+[php]:
+[sql]:
+[proc]:
