@@ -7,7 +7,7 @@
 * [Rules for developers][rules]
 
 [how]: https://github.com/caceres-lab/InvFEST-code/wiki/How-does-InvFEST-work%3F
-[php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation-2.0
+[php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation
 [sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-processes
 [problems]: https://github.com/caceres-lab/InvFEST-code/wiki/How-to-solve-common-problems
