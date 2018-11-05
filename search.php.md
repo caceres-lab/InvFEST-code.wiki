@@ -9,3 +9,5 @@ It generates the [_Search_](http://invfestdb.uab.cat/search.php) menu from the w
 * `php/footer.php`: it is included at the end of the code to print the footer of the page. 
 
 ### Description
+
+Basically, after closing the header banner from InvFEST, it prints `$search_inv`, which corresponds to the _Search inversions_ section, and if the user is logged in, it also prints `$add_pred`, to include the _Add inversion predictions_ and _Add inversion validation_ sections. After that, they are written all the examples to use the search bar. 
