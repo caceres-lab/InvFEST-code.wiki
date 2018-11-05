@@ -1,1 +1,21 @@
-Check out the rules for developers and the rules for DB developers
+## Wiki style rules
+
+1. Connect the different Wiki pages as much as possible. Example: "Here a link is provided to the [`index.php`](https://github.com/caceres-lab/InvFEST-code/wiki/index.php) corresponding page, which can be also accessed from the [list of php files](https://github.com/caceres-lab/InvFEST-code/wiki/php-documentation)". 
+1. Spare no efforts in including and maintaining updated as much tables of contents as possible, with their corresponding links. Take especial care of the [custom sidebar and main page](https://github.com/caceres-lab/InvFEST-code/wiki/_Sidebar).
+1. Files and folders must be provided with the complete path starting from the `invdb` main folder, formatted as in-line code. Example: `invdb/php/examplefile.php`.
+1. Menus, pages, sections etc. in the InvFEST web page must be written in italics and capitalized when mentioned, and it is always a good idea to provide the corresponding link, if possible. Example: "In the [_Main page_](http://invfestdb.uab.cat/index.php) of InvFEST there is a _News_ section and a _How to cite_ section".
+1. When some code is included, it must be shown in a block; in-line code format is reserved to files and folders (see rule 3). Example: 
+
+```
+# This code is to list all the files in invdb from the command line
+ls invdb/
+```
+
+
+## Rules for PHP developers
+
+See the [rules for developers](https://github.com/caceres-lab/InvFEST-code/wiki/rules-for-developers)
+
+## Rules for DB developers
+
+See the [rules for DB developers](https://github.com/caceres-lab/InvFEST-code/wiki/rules-for-db-developers)
