@@ -48,12 +48,13 @@ Here, a list is provided with the php files involved in the performance of the I
 | php/logout.php                                     | Logout form.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | php/new_gene.php                                   | Adds a new gene to the affected genes list. It is executed when adding an effected gene by the "add gene" option from the section "Functional_effects" of the report page.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | php/new_study.php                                  | New study" form page which is open when clicking on the "add a new study" button. It sends the specified information to `php/add_study.php`.|
-|php_global_variables.php	| Defines the form for the Status, Effects and Definition methods inversion's attributes.|
-|security_layer.php	|Login control. If the user is not logged in, it redirects him to the InvFEST home webpage.|
-|select_index.php	|Sends multiple queries to the database to select/store specific data into variables which are retrieved in other php pages.|
-|select_new_study.php	||
-|select_new_validation.php	||
-|select_report.php	| Queries and retrieves the data for the specified inversion that is required for the `report.php`.|
-|select_split_inv.php	||
-|showinv.php	||
-|structure_page.php	|Contains predefined structure html sections and php variables that can be used in any other php page just including the `structure_page.php` php.update_validation.php	 |
+|php/php_global_variables.php	| Defines the form for the Status, Effects and Definition methods inversion's attributes.|
+|php/security_layer.php	|Login control. If the user is not logged in, it redirects him to the InvFEST home webpage.|
+|php/select_index.php	|Sends multiple queries to the database to select/store specific data into variables which are retrieved in other php pages.|
+|php/select_new_study.php	||
+|php/select_new_validation.php	||
+|php/select_report.php	| Queries and retrieves the data for the specified inversion that is required for the `report.php`.|
+|php/select_split_inv.php	||
+|php/showinv.php	||
+|php/structure_page.php	|Contains predefined structure html sections and php variables that can be used in any other php page just including the `structure_page.php` |
+|php/update_validation.php	 ||
