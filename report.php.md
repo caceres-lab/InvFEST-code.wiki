@@ -3,7 +3,7 @@ It generates the _Report_ page for the InvFEST inversions, which is the central 
 
 
 
-> **Pro tip:** to directly access an inversion report, you can modify the link (http://invfestdb.uab.cat/report.php?q=), adding the ID for you inversion of interest at the end. You can check all the IDs in the `inversions.id` column in the database.
+> **Pro tip:** to directly access an inversion report, you can modify the link (http://invfestdb.uab.cat/report.php?q=), adding the ID for your inversion of interest at the end. You can check all the IDs in the `inversions.id` column in the database.
 
 ### Included files 
 
