@@ -15,9 +15,9 @@ This file takes information from:
 * `php/echo_menu.php` it is included after defining the needed functions, around line 1489, to add the header to the page. 
 * `php/footer.php`: it is included at the end of the code to print the footer of the page. 
 
-###  Sections description
+###  Description
 
-This page is subdivided in this sections. All the forms to add information are hidden for not logged users, as well as the _Advanced inversion edition_ section. 
+The page is subdivided in sections, so it is the file. All the forms to add information are hidden for not logged users, as well as the _Advanced inversion edition_ section. 
 
 
 > **Pro tip:** when working in this file, remember that each section has a commented title that you can search to quickly find what you want to edit, e.g. <!------ GENERAL INFORMATION ------>,  <!------- BREAKPOINTS ------->, etc.
