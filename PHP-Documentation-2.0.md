@@ -23,7 +23,7 @@ NOTE: this page is being migrated to the php documentation page and individual p
 
 * **report.php**:
 
-     ~~Report page for the specified inversion.~~ It is divided in 9 sections (General information, Region map, Predictions, Validations and genotyping, Frequency, Breakpoints, Evolutionary history, Functional effects, and Report history). ~~The inversion's information is mainly retrieved from the database through `select_report.php`.~~ 
+~~Report page for the specified inversion.It is divided in 9 sections (General information, Region map, Predictions, Validations and genotyping, Frequency, Breakpoints, Evolutionary history, Functional effects, and Report history). The inversion's information is mainly retrieved from the database through `select_report.php`.~~ 
 
 ~~* **search.php**:~~
 
