@@ -4,7 +4,7 @@ It generates the [_Search_](http://invfestdb.uab.cat/search.php) menu from the w
 
 *  [`php/select_index.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_index.php): sends multiple queries to the database to select/store specific data into variables which are retrieved in other PHP pages.
 *  [`php/select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php): this file will receive the obtained inversion id from the query and process it to fill the corresponding _Report_ page. 
-*  `php/structure_page.php`: includes HTML <head> and other settings for the page. 
+*  `php/structure_page.php`: includes HTML \<head\> and other settings for the page. 
 * `php/echo_menu.php` : it is included after closing the header around line 48, to add the menus of the page.
 * `php/footer.php`: it is included at the end of the code to print the footer of the page. 
 
