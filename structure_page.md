@@ -1,4 +1,4 @@
-Contains predefined structure HTML sections and PHP variables that can be used in any other PHP page, it is specially important in ??
+Contains predefined structure HTML sections and PHP variables to build the _Search inversions_, _Add inversion prediction_, and _Add inversion validation_ sections of the _Search inversions_ menu in the web page. 
 
 ###Included files
 
