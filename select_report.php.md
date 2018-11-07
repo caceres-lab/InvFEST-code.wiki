@@ -5,7 +5,7 @@ Queries and retrieves the data for the specified inversion that is required for 
 This file takes information from:
 
 *  [`php/php_global_variables.php`](https://github.com/caceres-lab/InvFEST-code/wiki/php_global_variables.php): it defines the correct formatting for some inversions attributes (i.e. makes the _Status_ red when is False and green when is Validated.
-* `php/db_conexion.php`: it controls whether the user is logged or not, provides the variable `$_SESSION[]`.
+* `php/db_conexion.php`:  it controls to which database is connected the web page depending on whether the user is logged or not, and if it is an admin user or a lab user. To do so, it uses the variable `$_SESSION[]`. 
 
 
 ### Description
