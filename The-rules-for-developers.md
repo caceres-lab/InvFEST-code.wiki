@@ -11,7 +11,7 @@ Anything considered useful for the Wiki objectives may be included. In the case 
 | Section | Content | Example |
 | -------|--------------|---|
 | Included files |  It lists the files that are called with the function `include()` in the PHP of interest and summarizes its role. In general, the summary is the same that you can find in the [PHP files list](https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation), sometimes with additional specifications. It is useful to know where the used information came from. |  [`report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/report.php) |
-| Description | Summary of the tasks performed by the program, in order of appearance. | [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php) |
+| Description | Summary of the tasks performed by the program, usually in order of appearance. | [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php) |
 | History | Major changes in the file. When a big problem is found, it may be summarized here with the solution. This will allow us to know which parts of the code are delicate or to solve similar problems in other programs. |[`php/insert_bp_features.php`](https://github.com/caceres-lab/InvFEST-code/wiki/insert_bp_features.php) | 
 | Pro tip | This is a special kind of section formatted  as a blockquote that can be incorporated anywhere in the Wiki page. There, users are supposaed to share those tips and tricks that they use when editing that file and make their lives easier. |   [`php/select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php) |
 
