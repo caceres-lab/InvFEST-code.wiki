@@ -53,7 +53,7 @@ Here, a list is provided with the php files involved in the performance of the I
 |`php/select_index.php	`|Sends multiple SQL queries to the database to select/store specific data into variables which are retrieved in other php pages.|
 |`php/select_new_study.php	`||
 |`php/select_new_validation.php	`||
-|[php/`select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php)	| Queries and retrieves the data for the specified inversion that is required for the [`report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/report.php)   .|
+|[`php/select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php)	| Queries and retrieves the data for the specified inversion that is required for the [`report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/report.php)   .|
 |`php/select_split_inv.php	`||
 |`php/showinv.php	`||
 |[`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page)	| Contains predefined structure HTML sections and PHP variables to build the _Search inversions_, _Add inversion prediction_, and _Add inversion validation_ sections of the _Search inversions_ menu in the web page. |
