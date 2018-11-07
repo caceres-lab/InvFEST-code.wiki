@@ -50,7 +50,7 @@ Here, a list is provided with the php files involved in the performance of the I
 |` php/new_study.php   `                               | _New study_ form page which is open when clicking on the _Add a new study_ button. It sends the specified information to `php/add_study.php`.|
 |[`php/php_global_variables.php`](https://github.com/caceres-lab/InvFEST-code/wiki/php_global_variables.php)| Defines the form for the Status, Effects and Definition methods inversion's attributes.|
 |`php/security_layer.php	`|Login control. If the user is not logged in, it redirects him to the InvFEST home webpage.|
-| [`php/select_index.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_index.php)`|Sends multiple SQL queries to the database to select/store specific data into variables which are retrieved in other php pages.|
+| [`php/select_index.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_index.php)|Sends multiple SQL queries to the database to select/store specific data into variables which are retrieved in other php pages.|
 |`php/select_new_study.php	`||
 |`php/select_new_validation.php	`||
 |[`php/select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php)	| Queries and retrieves the data for the specified inversion that is required for the [`report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/report.php)   .|
