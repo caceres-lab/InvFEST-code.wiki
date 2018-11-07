@@ -11,7 +11,7 @@ This file takes information from:
 
 *  [`php/select_report.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_report.php): depending on the section, from this file comes part or all of the information that is finally printed, which is usually contained in variables following the structure `$echo_` + something similar to the name of the section (e.g. `$echo_predictions`, `$echo_validations`). Another important variable that comes from this file is `$r[]`.
 *  [`php/php_global_variables.php`](https://github.com/caceres-lab/InvFEST-code/wiki/php_global_variables.php): it defines the correct formatting for some inversions attributes (i.e. makes the _Status_ red when is False and green when is Validated.
-* `php/db_conexion.php`: it controls whether the user is logged or not, provides the variable `$_SESSION[]`.
+* `php/db_conexion.php`:  it controls to which database is connected the web page depending on whether the user is logged or not, and if it is an admin user or a lab user. To do so, it uses the variable `$_SESSION[]`. 
 * `php/echo_menu.php` it is included after defining the needed functions, around line 1489, to add the menus of the page. 
 * `php/footer.php`: it is included at the end of the code to print the footer of the page. 
 
