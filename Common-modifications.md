@@ -2,4 +2,4 @@ There are some modifications and unfortunately some errors too, that are recurre
 
 | Question | Short answer | 
 |----------|------------|
-| How to add new filters to the search bar in the _Search inversions_ section. | The form is defined in [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php)	and the information processed in  | 
+| [How to add new filters to the search bar in the _Search inversions_ section.](https://github.com/caceres-lab/InvFEST-code/wiki/Add-new-filters) | The form is defined in [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php)	and the information processed in [`search_invdb2.php`](https://github.com/caceres-lab/InvFEST-code/wiki/search_invdb2.php) | 
