@@ -31,7 +31,7 @@ NOTE: this page is being migrated to the php documentation page and individual p
 
 * **search_invdb2.php**:
 
-    ~~Retrieve the InvFEST matched inversions from the `search.php` query.~~ When the query is done, the search website page is reloaded but now using the `search_invdb2.php` page instead of the search.php.
+~~Retrieve the InvFEST matched inversions from the `search.php` query. When the query is done, the search website page is reloaded but now using the `search_invdb2.php` page instead of the search.php.~~
 
 * **showinv.php**:
 
