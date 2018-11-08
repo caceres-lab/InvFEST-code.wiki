@@ -1,4 +1,4 @@
-Contains predefined structure HTML sections and PHP variables to build the _Search inversions_, _Add inversion prediction_, and _Add inversion validation_ sections of the _Search inversions_ menu in the web page. 
+Contains predefined structure HTML sections and PHP variables to build the _Search inversions_, _Add inversion prediction_, and _Add inversion validation_ sections of the [_Search inversions_](http://invfestdb.uab.cat/search.php) menu in the web page. 
 
 ### Included files
 
