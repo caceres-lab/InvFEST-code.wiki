@@ -6,7 +6,7 @@ Welcome to the InvFEST code wiki!
   * [PHP documentation][php]
   * [MySQL documentation][sql]
   * [Common processes][proc]
-* [How to solve common problems/mistakes][problems]
+* [Common modifications][problems]
 * [Backups and updates][bkup]
 * [Rules for developers][rules]
 
