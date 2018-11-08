@@ -38,7 +38,7 @@ The sections defined with this program are stored in the following variables:
 
 ```
   
-* `search_inv`: contains the search bar, uses the functions in `$head_search` to allow the filtering, and has the form to use the _Batch Query_ tool. 
+* `$search_inv`: contains the search bar, uses the functions in `$head_search` to allow the filtering, and has the form to use the _Batch Query_ tool. 
 
 
-* `add_pred`: contains the forms to add validations and predictions, either one by one or massively with a file.
+* `$add_pred`: contains the forms to add validations and predictions, either one by one or massively with a file.
