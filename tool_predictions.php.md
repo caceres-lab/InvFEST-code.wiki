@@ -25,7 +25,7 @@ If there is information about the individuals in the study (a.k.a. if the `$indi
 
 Once all the predictions are included into the database, the information that is actually displayed as output in the web page is gathered with a query, processed and finally printed. 
 
-The program creates a `.gff` file with the new breakpoints which is used by  `php/run_breakseq.sh` when it is executed to create inversion's BreakSeq annotation.finally the footer is included. 
+The program creates a `.gff` file with the new breakpoints which is used by  `php/run_breakseq.sh` when it is executed to create inversion's BreakSeq annotation. Finally the footer is included. 
 
 
 
