@@ -2,7 +2,7 @@
   * [PHP documentation][php]
   * [MySQL documentation][sql]
   * [Programs in context][proc]
-* [Common modifications][problems]
+* [Common errors and modifications][problems]
 * [Backups and updates][bkup]
 * [Rules for developers][rules]
 
@@ -10,6 +10,6 @@
 [php]: https://github.com/caceres-lab/InvFEST-code/wiki/PHP-Documentation
 [sql]: https://github.com/caceres-lab/InvFEST-code/wiki/SQL-Documentation
 [proc]: https://github.com/caceres-lab/InvFEST-code/wiki/Programs-in-context
-[problems]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-modifications
+[problems]: https://github.com/caceres-lab/InvFEST-code/wiki/Common-errors-and-modifications
 [bkup]: https://github.com/caceres-lab/InvFEST-code/wiki/backups-and-updates
 [rules]: https://github.com/caceres-lab/InvFEST-code/wiki/The-rules-for-developers
