@@ -1,4 +1,4 @@
-There are some modifications and unfortunately some errors too, that are recurrent and it is worth to have here documented to quickly solve them when they appear. 
+There are some queries, modifications and unfortunately some errors too, that are recurrent and it is worth to have here documented to quickly solve them when they appear. 
 
 | Question | Short answer | 
 |----------|------------|
