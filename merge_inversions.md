@@ -41,6 +41,9 @@ The validations are incorporated similarly. All the validations that are not lin
 ### Set breakpoints
 When all the 4 breakpoints have been specified to come from the inversions and are all in the correct order, the procedure `add_BP` is called to add a new line into `INVFEST-DB.breakpoints` as a manual curation. If there is not such list, the procedure `update_BP` will make an default automatic definition. 
 
+### Update complexity
+The complexity tag in the inversion is updated with the `revise_complexity` procedure. 
+
 #### Status and amount of predictions and validations
 The new status is estimated if there is not a previous one that the user wishes to apply. This time, both the list of inversions and the inversion giving the name are taken into account, with the condition:
 
