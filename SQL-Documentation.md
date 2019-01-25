@@ -1,7 +1,17 @@
 | Procedure | Function | 
 |-----------|----------|
-| | |
-| | |
+| `add_BP`  | |
+| `add_evolutionary_info`  | |
+| `add_fosmid`  | |
+| `add_fosmid_prediction`  | |
+| `add_fosmid_validation`  | |
+| ``  | |
+| ``  | |
+| ``  | |
+| ``  | |
+| ``  | |
+| ``  | |
+
 
 
 ### Stored procedure
