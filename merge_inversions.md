@@ -22,7 +22,6 @@ It is a procedure to merge two or more inversions into the same one. It can also
 
 ### Cursors
 * `predi_cur`: selects all the predictions from the involved inversions (except that giving the name), without repetition.
-* `predi_cur_new`: it is a cursor to iterate over all the predictions in a given inversion stored in `working_inv_id`. It returns the coordinates to compare the predictions with themselves.
 * `evo_cur`: select orientation of the inversions (except that giving the name) in other species. 
 * `vali_cur`: select  all the validations from  the involved inversions (except that giving the name), without repetition.
 
