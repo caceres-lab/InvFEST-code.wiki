@@ -38,10 +38,10 @@ When the inversion is created or restarted (the id is stored in `working_inv_id`
 #### Validations
 The validations are incorporated similarly. All the validations that are not linked to the merged inversion already  are incorporated to the tables `INVDEST-DB.validation` and `INVFEST-DB.individuals_detection` again.
 
-### Set breakpoints
+#### Set breakpoints
 When all the 4 breakpoints have been specified to come from the inversions and are all in the correct order, the procedure `add_BP` is called to add a new line into `INVFEST-DB.breakpoints` as a manual curation. If there is not such list, the procedure `update_BP` will make an default automatic definition. 
 
-### Update complexity
+#### Update complexity
 The complexity tag in the inversion is updated with the `revise_complexity` procedure. 
 
 #### Status and amount of predictions and validations
