@@ -1,8 +1,14 @@
 It is a procedure that adds new predictions to the database, creating or updating inversions as needed. When a prediction matches more than one inversion, it is used as a bridge to merge them. When not all the predictions agree with the current inversion breakpoints, the inversion is marked as 'Complex'.
 
+### Required input
+
+* `newInv_chr_val` - `VARCHAR(255)`: Chromosome for the new prediction.
+* `newInv_bp1s_val`, `newInv_bp1e_val`, `newInv_bp2s_val`, `newInv_bp2e_val` - `INT`: Coordinates for the new prediction.
+*  `newInv_studyName_val` - `VARCHAR(255)`: Study name for the new prediction.
+* `user_id_val` - `INT`: User ID.
 
 
-### Cursors
+### CursorsREVISETHISLASTBP
 
 * `merge_inv_cur`: given a set of coordinates stored in `newInv_RBP1s_val`, `newInv_RBP1e_val`, `newInv_RBP2s_val`, `newInv_RBP2e_val` and `newInv_chr_val`, it finds the IDs of inversions that overlap [breakpoint-to-breakpoint](https://github.com/caceres-lab/InvFEST-code/wiki/Frequently-asked-questions) with the [latest inversion breakpoints](https://github.com/caceres-lab/InvFEST-code/wiki/Frequently-asked-questions), and counts the total amount of predictions that they have.
 
@@ -12,5 +18,11 @@ It is a procedure that adds new predictions to the database, creating or updatin
 
 First, the confidence interval of the study is stored in `prediction_error_val`. If the breakpoints provided as input are smaller than the confidence interval, this margin of error is added to either side of the breakpoints. The new coordinates are stored in `newInv_RBP1s_val`, `newInv_RBP1e_val`, `newInv_RBP2s_val` and `newInv_RBP2e_val`.
 
-The information processing is prepared: the amount of lines returned by `merge_inv_cur` is stored into `num_rows_merged` and a new automatic inversion name and research ID are prepared. 
+The information for the processing is prepared: the amount of overlapping inversions (`num_rows_merged`), possible new inversion name (`name_val`) and possible new research ID (`newInv_id_val`).
+
+Then there are three possible situations:
+
+* New inversions (`num_rows_merged` =0): The new information is incorporated to the inversions table and predictions table; the procedure `update_BP` makes automatic breakpoints for the inversion. 
+* Unique match (`num_rows_merged` = 1)
+* Bridge prediction (`num_rows_merged > 1)
 
