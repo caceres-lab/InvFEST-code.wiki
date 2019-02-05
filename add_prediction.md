@@ -8,7 +8,7 @@ It is a procedure that adds new predictions to the database, creating or updatin
 * `user_id_val` - `INT`: User ID.
 
 
-### CursorsREVISETHISLASTBP
+### Cursors
 
 * `merge_inv_cur`: given a set of coordinates stored in `newInv_RBP1s_val`, `newInv_RBP1e_val`, `newInv_RBP2s_val`, `newInv_RBP2e_val` and `newInv_chr_val`, it finds the IDs of inversions that overlap [breakpoint-to-breakpoint](https://github.com/caceres-lab/InvFEST-code/wiki/Frequently-asked-questions) with the [latest inversion breakpoints](https://github.com/caceres-lab/InvFEST-code/wiki/Frequently-asked-questions), and counts the total amount of predictions that they have.
 
