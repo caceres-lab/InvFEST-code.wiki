@@ -13,6 +13,7 @@
 | `add_IR`  | |
 | `add_news`  | Adds news to the _News_ section in the [_Main page_](http://invfestdb.uab.cat/index.php) of InvFEST. |
 | `add_phenotipic_effect`  | Adds the information of phenotypic consequence of the inversion.|
+| [`add_prediction`](https://github.com/caceres-lab/InvFEST-code/wiki/add_prediction) | Adds new predictions to the database, creating or updating inversions as needed. When not all the predictions agree with the current breakpoints, the inversion is marked as 'Complex'|
 | `add_study`  | Adds a new study that predicts or validates inversions. Part of the information is taken from PubMed, and part is given by the user filling an 'Add study' form in the [_Search page_](http://invfestdb.uab.cat/search.php) of InvFEST. |
 | `add_TE`  | |
 | `add_validation`  | Adds the new ID of a new validation entry to an existing inversion. This process automatically updates the status of the inversion.  |
@@ -35,7 +36,6 @@
 | `set_prediction_checking`  | |
 | `setup_korbel_validation`  | |
 | `setup_prediction`  | |
-| [`setup_pred_to_inv_merge`](https://github.com/caceres-lab/InvFEST-code/wiki/add_prediction) | Adds new predictions to the database, creating or updating inversions as needed. When not all the predictions agree with the current breakpoints, the inversion is marked as 'Complex'|
 | `setup_validation` ||
 | `simpleproc`  | |
 | `split_inv`  | Manages the information initially in a single inversion to split it in two new ones and redistribute the predictions, validations and all the associated data. |
