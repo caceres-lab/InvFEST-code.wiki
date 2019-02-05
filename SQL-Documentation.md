@@ -16,7 +16,6 @@
 | [`add_prediction`](https://github.com/caceres-lab/InvFEST-code/wiki/add_prediction) | Adds new predictions to the database, creating or updating inversions as needed. When not all the predictions agree with the current breakpoints, the inversion is marked as 'Complex'|
 | `add_study`  | Adds a new study that predicts or validates inversions. Part of the information is taken from PubMed, and part is given by the user filling an 'Add study' form in the [_Search page_](http://invfestdb.uab.cat/search.php) of InvFEST. |
 | `add_TE`  | |
-| `add_validation`  | Adds the new ID of a new validation entry to an existing inversion. This process automatically updates the status of the inversion.  |
 | `calltest`  | It is a test procedure. |
 | `change_inversion_status`  | |
 | `checking_prediction_in_rmsk`  | Forces mandatory FALSE status and adds a 'prediction within repeats' comment for the desired prediction. |
@@ -48,7 +47,7 @@
 | `update_info`  | |
 | `update_inv_range`  | |
 | `update_study`  | |
-| `update_validation`  | |
+| [`update_validation`](https://github.com/caceres-lab/InvFEST-code/wiki/update_validation)  |This procedure serves both for adding or editing the basic information of validations. |
 
 
 
