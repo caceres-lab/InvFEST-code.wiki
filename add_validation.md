@@ -12,10 +12,6 @@ Adds the new ID of a new validation entry to an existing inversion. This process
 * `checked_val` - `VARCHAR(255)`: This indicates if the status should be forced or not.
 * `user_id_val` - `INT`: User ID.
 
-### Cursors
-
-* `prediction_cur`: Selects the research ID and research name for the predictions in the inversion. 
-
 ## Description
 
 First, since only the inversion name is inputed, the inversion ID is stored in `inv_id_val`. After that, a new validation entry is included in the `validation` table and the validations amount in the `inversions` table modified accordingly. 
