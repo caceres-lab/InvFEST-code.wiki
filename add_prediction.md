@@ -24,7 +24,7 @@ Then there are three possible situations:
 
 * New inversions (`num_rows_merged` =0): The new information is incorporated to the inversions table and predictions table; the procedure `update_BP` makes automatic breakpoints for the new inversion. 
 * Unique match (`num_rows_merged` = 1): The existing inversion is updated (tables `predictions` and `inversions` are modified). 
-* Bridge prediction (`num_rows_merged > 1): A list is build with the IDs of all the overlapping inversions, and the procedure `merge_inversions` is called to join them together. 
+* Bridge prediction (`num_rows_merged` > 1): A list is build with the IDs of all the overlapping inversions, and the procedure `merge_inversions` is called to join them together. 
 
 Finally, in all cases the breakpoints are updated with `update_BP` and the complexity is revised with `revise_compexity`.
 
