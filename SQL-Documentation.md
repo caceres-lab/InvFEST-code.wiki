@@ -37,7 +37,7 @@
 | `setup_prediction`  | |
 | `setup_validation` ||
 | `simpleproc`  | |
-| `split_inv`  | Manages the information initially in a single inversion to split it in two new ones and redistribute the predictions, validations and all the associated data. |
+| [`split_inv`](https://github.com/caceres-lab/InvFEST-code/wiki/split_inv)  | Manages the information initially in a single inversion to split it in two new ones and redistribute the predictions, validations and all the associated data. |
 | `test`  | |
 | `test_prediction_boot`  | |
 | [`update_BP`](https://github.com/caceres-lab/InvFEST-code/wiki/update_BP)  | Updates all the information related to the inversion breakpoints, and adds all the breakpoints calculated with the 'default informatic definition'. It is necessary after procedures like merges, splits, predictions, the incorporation of a new manual curation and the update of the genome assembly. |
