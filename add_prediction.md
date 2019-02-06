@@ -5,7 +5,7 @@ It is a procedure that adds new predictions to the database, creating or updatin
 * `newInv_chr_val` - `VARCHAR(255)`: Chromosome for the new prediction.
 * `newInv_bp1s_val`, `newInv_bp1e_val`, `newInv_bp2s_val`, `newInv_bp2e_val` - `INT`: Coordinates for the new prediction.
 *  `newInv_studyName_val` - `VARCHAR(255)`: Study name for the new prediction.
-* `user_id_val` - `INT`: User ID.
+* `user_id_val` - `INT`: User ID
 
 
 ### Cursors
@@ -24,7 +24,7 @@ Then there are three possible situations:
 
 * New inversions (`num_rows_merged` =0): The new information is incorporated to the inversions table and predictions table; the procedure `update_BP` makes automatic breakpoints for the new inversion. 
 * Unique match (`num_rows_merged` = 1): The existing inversion is updated (tables `predictions` and `inversions` are modified). 
-* Bridge prediction (`num_rows_merged` > 1): A list is build with the IDs of all the overlapping inversions, and the procedure `merge_inversions` is called to join them together. 
+* Bridge prediction (`num_rows_merged` > 1): A list is build with the IDs of all the overlapping inversions, and the procedure `merge_inversions` is called to join them together. However, if there was a previous split event between some of the inversions in the list, a message warns about it.
 
 Finally, in all cases the breakpoints are updated with `update_BP` and the complexity is revised with `revise_compexity`.
 
