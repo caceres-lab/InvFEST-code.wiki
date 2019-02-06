@@ -18,7 +18,7 @@ It is a procedure to split an inversion into two different ones.
 
 ### Description
 
-
+For each new inversion, a copy of the original one is made in the `inversions` table, the predictions and validations associated to that are incorporated and a new name is given to the inversion. Once they are both incorporated to the database, the `update_BP` and `revise_complexity` procedures are called for each of them. 
 
 
 
