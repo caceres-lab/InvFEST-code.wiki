@@ -31,6 +31,6 @@ The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php)
 
 ```
 
-**Edit [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php)**
+**Edit [`search.invdb2.php`](https://github.com/caceres-lab/InvFEST-code/wiki/search_invdb2.php.php)**
 
 In the code  between line 235 and 480 the filters are converted into MySQL conditions to make a query in the database. You should add a new condition in the loop that fills a specific array for the new filter and a code block after the loop to complete `$where` and  `$from` if the mentioned array is not empty.
