@@ -1,4 +1,4 @@
-The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php) section offers the option to refine your search with many filters. About which and how many filters are available, the limit is your imagination. When incorporating new filters, we recommend you to find a filter that works similarly to the new ones and copy the structure that they follow. The steps to have a fully operative new filter are:
+The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php) section offers the option to refine your search with many filters. About which and how many filters can be available, the limit is your imagination. When incorporating new filters, we recommend you to find a filter that works similarly to the new ones and copy the structure that they follow. The steps to have a fully operative new filter are:
 
 **Edit [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php)**
 
