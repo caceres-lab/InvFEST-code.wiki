@@ -23,7 +23,7 @@ The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php)
 
 2                   var optionA='<select name=\"field_value[]\" id=\"optionid';
 
-# Finally, there is a function with an if that needs an else for each filter, so a structure like the following is necesssary:
+# Finally, there is a function with an if that needs an else for each filter, so a structure like the following is necesssary around line 135:
 
   else if (field.value== 'optionid') {
      $('#'+pos).html(field_value2_hiddenA+pos+field_value2_hiddenB+selectBooleanA+pos+selectBooleanC+optionA+pos+optionB);
