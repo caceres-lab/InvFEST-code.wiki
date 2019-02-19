@@ -43,4 +43,6 @@ In this file they are created the lists for the drop-down menus. The list of the
 
 **Edit [`search_invdb2.php`](https://github.com/caceres-lab/InvFEST-code/wiki/search_invdb2.php.php)**
 
+Start a variable for your mysql query around line 107.
+
 In the code  between line 235 and 480 the filters are converted into MySQL conditions to make a query in the database. You should add a new condition in the loop that fills a specific array for the new filter and a code block after the loop to complete `$where` and  `$from` if the mentioned array is not empty.
