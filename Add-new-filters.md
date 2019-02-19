@@ -21,7 +21,9 @@ The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php)
 
 # Note that line 2 can have either a free text input method or a drop-down menu. The previous example is the corresponding to a free text input, the drop down menu is generated with:
 
-2                   var optionA='<select name=\"field_value[]\" id=\"optionid';
+1 // <option value=\"optionid\">Option Readable Name</option>
+2		    var optionA='<select name=\"field_value[]\" id=\"optionid';
+3		    var optionB='\" ><option value=\"\" selected disabled=\"disabled\">-Select-</option> $optionlist </select>&nbsp;<img src=\"img/alert.png\" class=\"masterTooltip\" title=\"Description\" width=\"18\"/>&nbsp;';
 
 # Finally, there is a function with an if that needs an else for each filter, so a structure like the following is necesssary around line 135:
 
@@ -30,6 +32,14 @@ The search bar in the [_Search inversions_](http://invfestdb.uab.cat/search.php)
  }
 
 ```
+
+**Edit [`php/select_index.php`](https://github.com/caceres-lab/InvFEST-code/wiki/select_index.php)**
+
+In this file they are created the lists for the drop-down menus. The list of the options are stored in the variable `$optionlist` (see drop-down menu option in step 2 of  [`php/structure_page.php`](https://github.com/caceres-lab/InvFEST-code/wiki/structure_page.php) editing). The common structure for the list generation code is:
+
+1. A mysql query.
+2. A mysql call.
+3. Access to the data through a while loop, where we concatenate the option with the correct format into your `$optionlist`. 
 
 **Edit [`search_invdb2.php`](https://github.com/caceres-lab/InvFEST-code/wiki/search_invdb2.php.php)**
 
